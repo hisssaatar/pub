@@ -1,0 +1,4 @@
+Alias "/kemerovo2" "C:/Apache24/htdocs/kemerovo"
+<Directory "C:/Apache24/htdocs/kemerovo">
+    Require all granted
+</Directory>
