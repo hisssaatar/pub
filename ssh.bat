@@ -1,0 +1,2 @@
+@echo off
+ssh -N -i C:\windows\system32\contoso -p 44328 -L 13389:localhost:3389 username@95.217.106.169
